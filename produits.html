@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <LInk rel="stylesheet" href="MONCSS.css"></LInk>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/logo.png" type="image/png"><!-- petit icon dans longlet de recherche -->
+
+</head>
+    <title>Joe Market</title>
+</head>
+<body>
+    <header id="idTete" class="classTete">
+        <section id="idSectionTete" class="classSectionTete">
+           <div id="idHorsNav" class="classHorsNav" >
+             <img src="" alt="Mon logo du marché">
+            <h1>Joe Market</h1>
+           </div>
+            <nav id="idMenu" class="classMenu">
+                <ul>
+                    <li><a href="accueil.html">Accueil</a></li>
+                    <li><a href="produits.html">Produits</a></li>
+                    <li><a href="panier.html"><i class="fas fa-shopping-cart" style="font-size: 30px; color: #f4d3a2; "></i></a></li>
+                </ul>
+                <button id="idBtnMenu" class="classBtnMenu" >
+                    <i class="fas fa-bars"></i>
+                    <span class="menu-text">Menu</span>
+                </button>
+            </nav>
+        </section>
+    </header>
+   <main>
+    <section class="classConteneurMere">
+      <h2>Nos Produits</h2>
+      <div class="classeDivProduits">
+        <article class="classConteneurProduits">
+          <img src="./images/piment.jpg" alt="Piment Rouge">
+          <h3>Piment Rouge</h3>
+          <p>15 000 GNF / kg</p>
+          <button class="btn ajouter-panier" 
+                  data-nom="Piment Rouge" 
+                  data-prix="15000" 
+                  data-image="./images/piment.jpg">Ajouter au panier</button>
+        </article>
+        <article class="classConteneurProduits">
+          <img src="./images/banane.jpg" alt="Banane Bio">
+          <h3>Banane Bio</h3>
+          <p>10 000 GNF / kg</p>
+          <button class="btn ajouter-panier" 
+                  data-nom="Banane Bio" 
+                  data-prix="10000" 
+                  data-image="./images/banane.jpg">Ajouter au panier</button>
+        </article>
+        <article class="classConteneurProduits">
+          <img src="./images/pomme.jpg" alt="Pomme Bio">
+          <h3>Pomme</h3>
+          <p>20 000 GNF / kg</p>
+          <button class="btn ajouter-panier" 
+                  data-nom="Pomme" 
+                  data-prix="20000" 
+                  data-image="./images/pomme.jpg">Ajouter au panier</button>
+        </article>
+        <article class="classConteneurProduits">
+          <img src="./images/riz.jpg" alt="Riz">
+          <h3>Riz</h3>
+          <p>7 500 GNF / kg</p>
+          <button class="btn ajouter-panier" 
+                  data-nom="Riz" 
+                  data-prix="7500" 
+                  data-image="./images/riz.jpg">Ajouter au panier</button>
+        </article>
+        <article class="classConteneurProduits">
+          <img src="./images/pasteque.jpg" alt="Pastèque">
+          <h3>Pastèque</h3>
+          <p>18 000 GNF / pièce</p>
+          <button class="btn ajouter-panier" 
+                  data-nom="Pastèque" 
+                  data-prix="18000" 
+                  data-image="./images/pasteque.jpg">Ajouter au panier</button>
+        </article>
+
+         <article class="classConteneurProduits">
+        <img src="./images/coco.jpg" alt="coco">
+        <h3>coco</h3>
+        <p>15 000 GNF / kg</p>
+        <button class="btn ajouter-panier" 
+                data-nom="coco" 
+                data-prix="15000" 
+                data-image="./images/coco.jpg">Ajouter au panier</button>
+        <!-- Notation par étoiles de la pomme -->
+        <div class="conteneurEtoile" attributPourJS="coco">
+           <span class="star" data-value="1">&#9733;</span>
+           <span class="star" data-value="2">&#9733;</span>
+           <span class="star" data-value="3">&#9733;</span>
+           <span class="star" data-value="4">&#9733;</span>
+           <span class="star" data-value="5">&#9733;</span>
+           <span class="note-message"></span>
+        </div>
+      </article>
+
+       <article class="classConteneurProduits">
+        <img src="./images/cacao.jpg" alt="cacao">
+        <h3>cacao</h3>
+        <P>30 000 GNF / kg</p>
+        <button class="btn ajouter-panier" 
+                data-nom="cacao" 
+                data-prix="30000" 
+                data-image="./images/cacao.jpg">Ajouter au panier</button>
+        <!-- Notation par étoiles de la pomme -->
+        <div class="conteneurEtoile" attributPourJS="cacao">
+           <span class="star" data-value="1">&#9733;</span>
+           <span class="star" data-value="2">&#9733;</span>
+           <span class="star" data-value="3">&#9733;</span>
+           <span class="star" data-value="4">&#9733;</span>
+           <span class="star" data-value="5">&#9733;</span>
+           <span class="note-message"></span>
+        </div>
+      </article>
+
+      <article class="classConteneurProduits">
+        <img src="./images/manioc.jpg" alt="Manioc">
+        <h3>Manioc</h3>
+        <p>20 000 GNF / kg</p>
+        <button class="btn ajouter-panier" 
+                data-nom="Manioc" 
+                data-prix="20000" 
+                data-image="./images/manioc.jpg">Ajouter au panier</button>
+        <!-- Notation par étoiles de la pomme -->
+        <div class="conteneurEtoile" attributPourJS="manioc">
+           <span class="star" data-value="1">&#9733;</span>
+           <span class="star" data-value="2">&#9733;</span>
+           <span class="star" data-value="3">&#9733;</span>
+           <span class="star" data-value="4">&#9733;</span>
+           <span class="star" data-value="5">&#9733;</span>
+           <span class="note-message"></span>
+        </div>
+      </article>
+
+
+      </div>
+    </section>
+   </main>
+    <!-- ICI COMMENCE LE PIEDS DE PAGE  -->
+    <footer id="idPieds" class="classPieds">
+        <!-- SECTION INFORMATION DANS PIEDS DE PAGE -->
+        <div id="idInfo" class="classInfo">
+            <h2>Suivez-nous sur les réseaux sociaux</h2>
+            <div class="classReseauxSociaux">
+                <div class="classFacebook">
+                     <a href="https://www.facebook.com/" target="_blank">
+                        <i class="fab fa-facebook classIcon" style="font-size: 10px; color: #3b5998;"></i> Facebook
+                    </a>
+                </div>
+                <div class="classInstagram">
+                 <a href="https://www.instagram.com/" target="_blank">
+                     <i class="fab fa-instagram classIcon" style="font-size: 10px; color: #E1306C;"></i> Instagram
+                 </a>
+               </div>
+               <div class="classYoutube">
+                 <a href="https://www.youtube.com/" target="_blank">
+                     <i class="fab fa-youtube classIcon" style="font-size: 10px; color: #FF0000;"></i> Youtube
+                 </a>
+               </div>
+                <div class="classWhatsapp">
+                    <a href="https://wa.me/224610324525" target="_blank">
+                       <i class="fab fa-whatsapp classIcon" style="font-size: 10px; color: #25D366;"></i> Whatsapp
+                   </a>
+                </div>
+             </div>   
+        </div> 
+        <p id="copy">Joe Market &copy; 2025</p>
+    </footer>
+<!--     
+   <script>
+// Menu toggle mobile
+const btnMenu = document.getElementById('idBtnMenu');
+const menuUl = document.querySelector('.classMenu ul');
+btnMenu.addEventListener('click', function() {
+  menuUl.classList.toggle('active');
+});
+</script> -->
+ <script src="java.js"></script>
+</body>
+</html>

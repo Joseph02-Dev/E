@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <LInk rel="stylesheet" href="MONCSS.css"></LInk>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/logo.png" type="image/png"><!-- petit icon dans longlet de recherche -->
+
+</head>
+    <title>Joe Market</title>
+</head>
+<body>
+    <header id="idTete" class="classTete">
+        <section id="idSectionTete" class="classSectionTete">
+           <div id="idHorsNav" class="classHorsNav" >
+             <img src="" alt="Mon logo du marché">
+            <h1>Joe Market</h1>
+           </div>
+            <nav id="idMenu" class="classMenu">
+                <ul>
+                    <li><a href="accueil.html">Accueil</a></li>
+                    <li><a href="produits.html">Produits</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="panier.html"><i class="fas fa-shopping-cart" style="font-size: 30px; color: #f4d3a2; "></i></a></li>
+                </ul>
+                <button id="idBtnMenu" class="classBtnMenu" >
+                    <i class="fas fa-bars"></i>
+                    <span class="menu-text">Menu</span>
+                </button>
+            </nav>
+        </section>
+    </header>
+   <main>
+    <section class="classConteneurMere">
+      <h2>Mon Panier</h2>
+      <div class="panier-table-wrapper">
+        <table class="panier-table">
+          <thead>
+            <tr>
+              <th>Produit</th>
+              <th>Nom</th>
+              <th>Prix</th>
+              <th>Quantité</th>
+              <th>Total</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><img src="images/piment.jpg" alt="Piment Rouge" style="width:50px; height:50px; object-fit:cover; border-radius:5px;"></td>
+              <td>Piment Rouge</td>
+              <td>15 000 GNF</td>
+              <td><input type="number" value="1" min="1" style="width:50px;"></td>
+              <td>15 000 GNF</td>
+              <td><button class="btn">Supprimer</button></td>
+            </tr>
+            <tr>
+              <td><img src="images/banane.jpg" alt="Banane Bio" style="width:50px; height:50px; object-fit:cover; border-radius:5px;"></td>
+              <td>Banane Bio</td>
+              <td>10 000 GNF</td>
+              <td><input type="number" value="2" min="1" style="width:50px;"></td>
+              <td>20 000 GNF</td>
+              <td><button class="btn">Supprimer</button></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="panier-total">
+          <strong>Total général : 35 000 GNF</strong>
+        </div>
+        <button class="btn" style="margin-top:20px;">Valider la commande</button>
+      </div>
+    </section>
+   </main>
+    <!-- ICI COMMENCE LE PIEDS DE PAGE  -->
+    <footer id="idPieds" class="classPieds">
+        <!-- SECTION INFORMATION DANS PIEDS DE PAGE -->
+        <!-- <div id="idInfo" class="classInfo"> -->
+            <!-- <h2>Suivez-nous sur les réseaux sociaux</h2>
+            <div class="classReseauxSociaux">
+                <div class="classFacebook">
+                     <a href="https://www.facebook.com/" target="_blank">
+                        <i class="fab fa-facebook classIcon" style="font-size: 20px; color: #3b5998;"></i> Facebook
+                    </a>
+                </div>
+                <div class="classInstagram">
+                 <a href="https://www.instagram.com/" target="_blank">
+                     <i class="fab fa-instagram classIcon" style="font-size: 20px; color: #E1306C;"></i> Instagram
+                 </a>
+               </div>
+               <div class="classYoutube">
+                 <a href="https://www.youtube.com/" target="_blank">
+                     <i class="fab fa-youtube classIcon" style="font-size: 20px; color: #FF0000;"></i> Youtube
+                 </a>
+               </div>
+                <div class="classWhatsapp">
+                    <a href="https://wa.me/224610324525" target="_blank">
+                       <i class="fab fa-whatsapp classIcon" style="font-size: 20px; color: #25D366;"></i> Whatsapp
+                   </a>
+                </div>
+             </div>   
+        </div> -->
+        <p id="copy">Joe Market &copy; 2025</p>
+    </footer>
+     
+    <!-- <script>
+// Menu toggle mobile
+const btnMenu = document.getElementById('idBtnMenu');
+const menuUl = document.querySelector('.classMenu ul');
+btnMenu.addEventListener('click', function() {
+  menuUl.classList.toggle('active');
+});
+</script> -->
+<script src="java.js"></script> 
+</body>
+</html>
